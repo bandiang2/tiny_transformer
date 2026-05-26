@@ -10,3 +10,12 @@ dependencies = [
     "torch>=2.12.0",
     "wandb>=0.27.0",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.14",
+]
+[tool.ruff]
+# General setting -->added
+line-length = 100
+select = ["E", "F", "I", "B"]
